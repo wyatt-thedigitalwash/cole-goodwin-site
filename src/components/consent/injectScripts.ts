@@ -13,6 +13,8 @@ const SITE_GA4 = "G-XCP3ME2XRN";
 
 const TAGS: LabelTagConfig = {
   gtm: "GTM-57H5TG35",
+  // Cole Goodwin's own pixel (added 2026-12-19).
+  metaPixels: ["1494296659476726"],
 };
 
 /** Inject scripts for every category the user has consented to. Additive only. */
